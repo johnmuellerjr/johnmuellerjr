@@ -1,6 +1,6 @@
 # John Mueller
 
-Founder of [AI Intel Desk](https://aiinteldesk.com). I build practical AI: verified intelligence, hands on training, and implementation that earns its keep. U.S. Army veteran, building toward a career in AI.
+Founder of [AI Intel Desk](https://aiinteldesk.com). I build practical AI: verified intelligence, hands on training, and implementation that earns its keep. U.S. Army veteran, building a career in AI.
 
 ## What I build
 
